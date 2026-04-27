@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sketch Jumper</title>
+  <style>
+    :root {
+      --paper: #fff7d6;
+      --ink: #1c1c1c;
+      --line: #1f1f1f;
+      --accent: #ffd957;
+      --accent-2: #4ac17d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #fbf5dc 0%, #f7edd0 100%);
+    }
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    header {
+      padding: 56px 0 28px;
+    }
+    .hero {
+      display: grid;
+      gap: 28px;
+      align-items: center;
+      grid-template-columns: minmax(0, 1.1fr) minmax(300px, 420px);
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 8px 14px;
+      border: 3px solid var(--line);
+      border-radius: 14px;
+      background: var(--accent);
+      font-weight: 700;
+      font-size: 14px;
+    }
+    h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(40px, 7vw, 68px);
+      line-height: 1;
+    }
+    .lead {
+      margin: 0;
+      max-width: 640px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    .hero-shot {
+      width: 100%;
+      border: 4px solid var(--line);
+      border-radius: 28px;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.16);
+      overflow: hidden;
+      background: #fff;
+    }
+    .hero-shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    section {
+      padding: 24px 0 40px;
+    }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 30px;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .panel {
+      padding: 20px;
+      border: 3px solid var(--line);
+      border-radius: 18px;
+      background: rgba(255, 252, 240, 0.86);
+    }
+    .panel h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+    }
+    .panel p,
+    .panel li {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .shots {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .shot {
+      border: 3px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .footer {
+      padding: 0 0 56px;
+      font-size: 15px;
+      color: #4e4e4e;
+    }
+    a {
+      color: inherit;
+    }
+    @media (max-width: 920px) {
+      .hero,
+      .grid,
+      .shots {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Offline iOS Arcade Game</div>
+          <h1>Sketch Jumper</h1>
+          <p class="lead">
+            A portrait SpriteKit platformer built with Objective-C for iPhone and iPad. Tilt to steer, tap to shoot, and climb through 50 progressively harder levels with saved stars, unlocks, and local-only progress.
+          </p>
+        </div>
+        <div class="hero-shot">
+          <img src="AppStoreAssets/Screenshots/iphone-6.9/01.png" alt="Sketch Jumper gameplay screenshot">
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Core Features</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Clear 50 Levels</h3>
+          <p>Every level uses a fixed seed for consistent layouts and steadily increasing difficulty.</p>
+        </article>
+        <article class="panel">
+          <h3>Reactive Controls</h3>
+          <p>Tilt left or right to steer. Tap the screen to fire upward and remove threats in your path.</p>
+        </article>
+        <article class="panel">
+          <h3>Pure Offline Play</h3>
+          <p>No account system, no ads, no analytics SDK, and no network connection required.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Gameplay Highlights</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>Platform Variety</h3>
+          <ul>
+            <li>Normal platforms for stable jumps</li>
+            <li>Moving platforms that shift your landing window</li>
+            <li>Breakable and fading platforms that punish hesitation</li>
+            <li>Boost platforms for stronger vertical climbs</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Arcade Progression</h3>
+          <ul>
+            <li>Saved stars and level unlocks</li>
+            <li>Repeatable stages for higher scores</li>
+            <li>Local progress storage on device</li>
+            <li>Music and sound effect switches</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Technical Profile</h3>
+          <ul>
+            <li>SpriteKit + Objective-C</li>
+            <li>Built with Xcode 26.3</li>
+            <li>Minimum target: iOS 13</li>
+            <li>Portrait support for iPhone and iPad</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure class="shot"><img src="AppStoreAssets/Screenshots/iphone-6.9/02.png" alt="Screenshot 2"></figure>
+        <figure class="shot"><img src="AppStoreAssets/Screenshots/iphone-6.9/03.png" alt="Screenshot 3"></figure>
+        <figure class="shot"><img src="AppStoreAssets/Screenshots/iphone-6.9/04.png" alt="Screenshot 4"></figure>
+        <figure class="shot"><img src="AppStoreAssets/Screenshots/iphone-6.9/05.png" alt="Screenshot 5"></figure>
+      </div>
+    </section>
+
+    <section class="footer">
+      <p>
+        Privacy Policy: <a href="privacy.html">privacy.html</a><br>
+        Support: <a href="mailto:hengbozail@163.com">hengbozail@163.com</a>
+      </p>
+    </section>
+  </div>
+</body>
+</html>
